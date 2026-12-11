@@ -115,7 +115,7 @@ def main():
         ("prep", preprocessor),
         ("model", RandomForestRegressor(
             random_state=RANDOM_STATE,
-            n_jobs=-1
+            n_jobs=1
         ))
     ])
 
@@ -140,7 +140,7 @@ def main():
         scoring="neg_root_mean_squared_error",
         cv=cv,
         random_state=RANDOM_STATE,
-        n_jobs=-1,
+        n_jobs=1,
         verbose=1
     )
 
