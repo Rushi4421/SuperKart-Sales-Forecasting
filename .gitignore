@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.log
+.env
+.venv/
+venv/
+backend/wheelhouse/
+frontend/wheelhouse/
+.ipynb_checkpoints/
+.DS_Store
